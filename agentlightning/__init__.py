@@ -1,10 +1,5 @@
-__version__ = "0.1.2"
+# Copyright (c) Microsoft. All rights reserved.
 
-from .client import AgentLightningClient, DevTaskLoader
-from .config import lightning_cli
-from .litagent import LitAgent
-from .logging import configure_logger
-from .reward import reward
-from .server import AgentLightningServer
-from .trainer import Trainer
-from .types import *
+"""Agent Lightning."""
+
+__version__ = "1.0.3"
